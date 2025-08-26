@@ -4,7 +4,7 @@
 Siply is a beautiful, privacy-focused alcohol unit tracker that helps you monitor your drinking habits with powerful insights and local data storage.
 
 ## Contact & Support
-- **Email**: [Your email here]
+- **Email**: musingsofrane+support@gmail.com
 - **GitHub Issues**: [Create an issue](https://github.com/rane-ai/siply-support/issues)
 - **App Store**: Rate and review on the App Store
 
